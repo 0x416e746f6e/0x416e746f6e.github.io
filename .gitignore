@@ -1,0 +1,11 @@
+# IDE
+
+.vscode
+
+# dev env
+
+.envrc
+
+# temp files
+
+.temp
