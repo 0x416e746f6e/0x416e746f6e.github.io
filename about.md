@@ -17,7 +17,7 @@ infrastructure](/services/).  For ourselves, we develop [mobile apps](/apps/)
 that make everyday routines a little easier.
 
 The engineering is backed by more than ten years of experience in designing,
-building and maintaining highly available systems.
+building and maintaining highly available systems.  Meet [our team](/team/).
 
 ## How we make apps
 
