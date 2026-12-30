@@ -17,7 +17,7 @@ Clinical psychologist
 
 Svetlana has more than 30 years of experience in psychology, and has specialised
 in eating disorders since 2011.  She wrote the printed workbook that our
-[Nutrition Workbook](/apps/nutrition-workbook/) app is based on.
+[Eating Behaviour Workbook](/apps/eating-behaviour-workbook/) app is based on.
 
 - **Practice:** headed the psychology department of CO-EUR, the European Obesity
   and Eating Disorders Center in the Netherlands, and founded IntuEat, an
@@ -29,6 +29,7 @@ in eating disorders since 2011.  She wrote the printed workbook that our
   from Lomonosov Moscow State University.
 - **Registration:** GZ-psycholoog (healthcare psychologist), BIG-registered in
   the Netherlands.
+- **Profile:** [LinkedIn](https://www.linkedin.com/in/svbronnikova/)
 
 ## Anton Bronnikov, founder
 

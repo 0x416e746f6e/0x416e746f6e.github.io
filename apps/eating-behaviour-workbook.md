@@ -1,12 +1,12 @@
 ---
-title: Nutrition Workbook
-permalink: /apps/nutrition-workbook/
+title: Eating Behaviour Workbook
+permalink: /apps/eating-behaviour-workbook/
 description: A private daily companion for keeping a regular meal routine, for iPhone and Android.
 ---
 
-<img class="icon" src="/assets/img/nutrition-workbook.svg" alt="Nutrition Workbook app icon" width="96" height="96">
+<img class="icon" src="/assets/img/eating-behaviour-workbook.svg" alt="Eating Behaviour Workbook app icon" width="96" height="96">
 
-# Nutrition Workbook
+# Eating Behaviour Workbook
 
 A daily companion for keeping a regular meal routine and practising self-support
 habits.  It turns the paper trackers of a printed workbook into an app.
