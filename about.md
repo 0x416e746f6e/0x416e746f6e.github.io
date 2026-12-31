@@ -23,7 +23,9 @@ building and maintaining highly available systems.  Meet [our team](/team/).
 
 - **Private by design.** We ask for no more data than an app needs to work, and
   prefer to keep it on the user's own device.
+
 - **No advertising.** Our apps are designed without ads and without tracking.
+
 - **One job, done well.** Each app solves one everyday problem.
 
 ## The company

@@ -12,20 +12,23 @@ A daily companion for keeping a regular meal routine and practising self-support
 habits.  It turns the paper trackers of a printed workbook into an app.
 {: .lead}
 
-**Status:** in development, for iPhone and Android.  The first version will be in
-Russian.
+**Status:** in development, for iPhone and Android.
 
 ## What it is designed to do
 
 - **Meal routine:** log the day's meals in a few taps, and see the whole week in
   one grid.
+
 - **Self-support skills:** choose short exercises from a library, such as
   breathing and mindfulness practices, with a timer where one is needed.
+
 - **Daily page:** write down goals, things to be grateful for, and notes.
+
 - **Weekly summary:** look back on the week in neutral words, without scores.
+
 - **Reminders:** optional reminders for meals and for filling in the day.
 
-## Supportive, not judgmental
+## Supportive, not judgemental
 
 The app doesn't count calories, doesn't track weight, and has no streaks to
 lose.  An empty day is just an empty day.

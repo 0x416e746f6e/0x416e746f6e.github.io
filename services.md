@@ -36,10 +36,16 @@ its fix.
 ## Technology we work with
 
 - **Cloud:** AWS, Google Cloud, Azure
+
 - **Platform:** Linux, Kubernetes, Nix
-- **Infrastructure as code:** Terraform, Ansible
-- **Observability:** Prometheus, Grafana
+
+- **Infrastructure as code:** Terraform, Ansible, SaltStack
+
+- **Observability:** Prometheus, VictoriaMetrics, Grafana
+
 - **Languages:** Go, Rust, Python, Bash
+
+- **Confidential Compute:** Intel SGX/TDX, AWS Nitro
 
 ## Working with us
 

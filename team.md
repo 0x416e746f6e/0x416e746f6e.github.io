@@ -23,12 +23,16 @@ in eating disorders since 2011.  She wrote the printed workbook that our
   and Eating Disorders Center in the Netherlands, and founded IntuEat, an
   outpatient clinic for eating disorders.  Earlier work includes Médecins Sans
   Frontières and the Dutch Ministry of Justice.
+
 - **Teaching:** trains and supervises psychotherapists, and has taught at Moscow
   State University and HSE University.
+
 - **Education:** PhD in Clinical Psychology and MSc in Psychology, cum laude,
   from Lomonosov Moscow State University.
+
 - **Registration:** GZ-psycholoog (healthcare psychologist), BIG-registered in
   the Netherlands.
+
 - **Profile:** [LinkedIn](https://www.linkedin.com/in/svbronnikova/)
 
 ## Anton Bronnikov, founder
@@ -44,9 +48,12 @@ leads our [infrastructure services](/services/) and develops our
 - **Focus:** architecture, automation, observability and incident response.
   Recent work is on blockchain infrastructure and confidential computing (Intel
   TDX, AWS Nitro Enclaves).
+
 - **Experience:** platform and reliability engineering at Chorus One, Navan and
   Nicolab, after leading the devops team of DELMIA Quintiq at Dassault Systèmes.
+
 - **Education:** MSc in Applied Mathematics, with a major in Information
   Technology.
+
 - **Profiles:** [GitHub](https://github.com/0x416e746f6e),
   [LinkedIn](https://www.linkedin.com/in/abronnikov/)

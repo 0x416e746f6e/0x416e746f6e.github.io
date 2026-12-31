@@ -21,14 +21,17 @@ through it, and moves on to the next.
 
 - **Saved items:** save what you buy once, with the stores that sell it, and add
   it to the list with a tap.
+
 - **A list for each store:** see everything at once, or only what one store
   sells.  An item sold by several stores is on each of their lists until you buy
   it in one.
+
 - **Crossing off:** tap an item to mark it as bought.
 
 ## What comes next
 
 - Adding items by voice, with a microphone button or with Siri.  Speech will be
   recognised on the phone.
+
 - Sharing one list between several iPhones through iCloud.  Only people you
   invite will have access.
